@@ -1,0 +1,7 @@
+requests>=2.28
+aiohttp>=3.8
+beautifulsoup4>=4.11
+lxml>=4.9
+ebooklib>=0.18
+chardet>=5.0
+tqdm>=4.64
